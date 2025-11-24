@@ -1,0 +1,160 @@
+/* Background */
+.note-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f3f4f6 0%, #e5e7eb 100%);
+  padding: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+}
+
+/* Loading */
+.note-loading {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #6b7280;
+  font-size: 1.2rem;
+}
+
+/* Header */
+.note-header {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(18px);
+  padding: 1rem 1.5rem;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(200, 200, 200, 0.4);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+}
+
+.btn-back {
+  background: white;
+  border: 1px solid #d1d1d6;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-back:hover {
+  background: #f9f9f9;
+}
+
+/* Status Pills */
+.note-status {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.viewers-pill {
+  background: #34c759;
+  padding: 6px 14px;
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+.saved-pill {
+  background: #34c759;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.saving-pill {
+  background: #ff9500;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.readonly-pill {
+  background: #ffdd99;
+  color: #b85b00;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* Glass Note Card */
+.note-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px);
+  padding: 2rem;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.note-title {
+  width: 100%;
+  font-size: 2rem;
+  border: none;
+  border-bottom: 1px solid #d1d1d6;
+  background: transparent;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  outline: none;
+  font-weight: 700;
+}
+
+/* Editor */
+.note-editor {
+  width: 100%;
+  height: 60vh;
+  border: 1px solid #d1d1d6;
+  border-radius: 12px;
+  padding: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  background: rgba(255, 255, 255, 0.85);
+  outline: none;
+  resize: none;
+}
+
+.note-editor:focus {
+  border-color: #007aff;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.25);
+}
+
+/* Online Users Box */
+.online-users {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: white;
+  padding: 1.5rem;
+  width: 240px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.online-users h4 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.user-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.3rem 0;
+}
+
+.user-avatar {
+  width: 34px;
+  height: 34px;
+  background: #007aff;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}

@@ -1,0 +1,106 @@
+/*Login.module.css
+/* Fullscreen Apple gradient + center layout */
+.login-wrapper {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(180deg, #f3f4f6 0%, #fcfdff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+}
+
+/* Glassmorphism card */
+.login-card {
+  width: 380px;
+  padding: 32px;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  box-shadow: 0 15px 40px rgba(249, 246, 246, 0.1);
+
+  animation: fadeIn 0.5s ease;
+}
+
+/* Title */
+.login-card h1 {
+  text-align: center;
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: #1c1c1e;
+}
+
+/* Label */
+.login-card label {
+  font-size: 0.95rem;
+  color: #3a3a3c;
+  font-weight: 600;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  margin: 8px 0 18px;
+  padding: 14px;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #d1d1d6;
+
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.login-card input:focus {
+  border-color: #007aff;
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.25);
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background: #007aff;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #0063d6;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 122, 255, 0.2);
+}
+
+/* Sign up link */
+.signup-text {
+  text-align: center;
+  margin-top: 18px;
+  color: #444;
+}
+
+.signup-text a {
+  color: #007aff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
